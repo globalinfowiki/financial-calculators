@@ -9,6 +9,7 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 🧮 Financial & Investment Calculators
 
+* [Old vs New Tax Regime Budget 2026-27 Calculator — Compare Slabs & Standard Deduction](https://www.globalinfowiki.in/2026/09/old-vs-new-tax-regime-budget-2026-27.html)
 * [Gratuity Calculator India 2026 — Calculate 15/26 Gratuity with New Wage Code Rules](https://www.globalinfowiki.in/2026/09/gratuity-calculator-india-2026.html)
 * [SWP Calculator India 2026 — Systematic Withdrawal Plan & Monthly Pension Estimator](https://www.globalinfowiki.in/2026/09/swp-calculator-india-2026-systematic.html)
 * [8th Pay Commission Salary Calculator 2026 — Estimate New Basic Pay, Fitment Factor & Allowance Hike](https://www.globalinfowiki.in/2026/09/8th-pay-commission-salary-calculator.html)
