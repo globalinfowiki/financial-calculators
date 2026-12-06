@@ -9,6 +9,18 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 🧮 Financial & Investment Calculators
 
+* [Startup ESOP Exercise Tax & Perquisite Value Calculator India](https://www.globalinfowiki.in/2026/11/startup-esop-exercise-tax-perquisite.html)
+* [Leave Encashment Tax Exemption Calculator India — Section 10(10AA) ₹25 Lakh Limit](https://www.globalinfowiki.in/2026/11/leave-encashment-tax-exemption.html)
+* [Section 80CCD(1B) vs 80CCD(2) Corporate NPS Tax Shield Calculator](https://www.globalinfowiki.in/2026/11/section-80ccd1b-vs-80ccd2-corporate-nps.html)
+* [GST LUT Export Refund & Accumulated Input Tax Credit (ITC) Calculator India](https://www.globalinfowiki.in/2026/11/gst-lut-export-refund-accumulated-input.html)
+* [Senior Citizen Fixed Deposit vs SCSS Quarterly Interest Calculator 2026](https://www.globalinfowiki.in/2026/10/senior-citizen-fixed-deposit-vs-scss.html)
+* [Gold Jewellery Making Charges & GST Breakup Calculator India 2026](https://www.globalinfowiki.in/2026/10/gold-jewellery-making-charges-gst.html)
+* [Car Loan vs Self-Financing & SIP Opportunity Cost Calculator India](https://www.globalinfowiki.in/2026/10/car-loan-vs-self-financing-sip.html)
+* [Commercial Real Estate Rental Yield & Cap Rate Calculator India 2026](https://www.globalinfowiki.in/2026/09/commercial-real-estate-rental-yield-cap.html)
+* [NPS vs Mutual Fund Tier 2 Calculator — Tax Benefits, Returns & Pension Comparison](https://www.globalinfowiki.in/2026/09/nps-vs-mutual-fund-tier-2-calculator.html)
+* [HRA Exemption Calculator 2026-27 — Calculate Tax-Free House Rent Allowance under Section 10(13A)](https://www.globalinfowiki.in/2026/09/hra-exemption-calculator-2026-27.html)
+* [Home Loan Prepayment & Tenure Reduction Calculator — Save Lakhs on Interest India](https://www.globalinfowiki.in/2026/09/home-loan-prepayment-tenure-reduction.html)
+* [VPF vs PPF vs EPF Calculator — Compare Voluntary Provident Fund Returns & Tax Exemption](https://www.globalinfowiki.in/2026/09/vpf-vs-ppf-vs-epf-calculator-compare.html)
 * [Old vs New Tax Regime Budget 2026-27 Calculator — Compare Slabs & Standard Deduction](https://www.globalinfowiki.in/2026/09/old-vs-new-tax-regime-budget-2026-27.html)
 * [Gratuity Calculator India 2026 — Calculate 15/26 Gratuity with New Wage Code Rules](https://www.globalinfowiki.in/2026/09/gratuity-calculator-india-2026.html)
 * [SWP Calculator India 2026 — Systematic Withdrawal Plan & Monthly Pension Estimator](https://www.globalinfowiki.in/2026/09/swp-calculator-india-2026-systematic.html)
@@ -151,6 +163,7 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 💳 Credit Cards & Banking Tools
 
+* [FD vs Debt Mutual Fund Post-Tax Returns Calculator 2026 — Section 50AA Impact](https://www.globalinfowiki.in/2026/09/fd-vs-debt-mutual-fund-post-tax-returns.html)
 * [Net Banking Password Reset Kaise Kare — SBI HDFC ICICI PNB Axis All Banks Guide](https://www.globalinfowiki.in/2026/08/net-banking-password-reset-kaise-kare.html)
 * [How to Integrate Open Banking APIs Into Your Shopify Checkout](https://www.globalinfowiki.in/2026/09/how-to-integrate-open-banking-apis-into.html)
 * [How to Choose the Best Business Credit Card for Amazon FBA Sellers](https://www.globalinfowiki.in/2026/08/how-to-choose-best-business-credit-card.html)
@@ -158,6 +171,8 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### ⚖️ Legal Help & RTI
 
+* [Wise vs Payoneer Fee Calculator for Indian Freelancers — Compare In-Hand INR & FIRA Charges](https://www.globalinfowiki.in/2026/10/wise-vs-payoneer-fee-calculator-for.html)
+* [Overtime Pay & Double Wage Calculator India — Factories Act & Wage Code Rules](https://www.globalinfowiki.in/2026/10/overtime-pay-double-wage-calculator.html)
 * [Top Proposal Automation Tools for B2B Consulting Firms](https://www.globalinfowiki.in/2026/07/top-proposal-automation-tools-for-b2b.html)
 * [How to Get Your First 10 Freelance Clients as a Software Engineer](https://www.globalinfowiki.in/2026/10/how-to-get-your-first-10-freelance.html)
 * [How to Automate Client Reporting for Digital Marketing Agencies](https://www.globalinfowiki.in/2026/09/how-to-automate-client-reporting-for.html)
@@ -170,6 +185,7 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 🎓 Education & Scholarships
 
+* [Child Higher Education & Inflation Planner — Calculate Future College Corpus India](https://www.globalinfowiki.in/2026/10/child-higher-education-inflation.html)
 * [College Tuition Planner — Estimate Total Education Cost](https://www.globalinfowiki.in/2026/07/college-tuition-planner-estimate-total.html)
 
 ### 🏥 Health Schemes & Benefits
@@ -179,6 +195,7 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 🏠 Property & Real Estate
 
+* [Capital Gains Tax Calculator Budget 2026 — LTCG & STCG on Equity, Property & Gold](https://www.globalinfowiki.in/2026/09/capital-gains-tax-calculator-budget.html)
 * [Rental Yield Calculator — Evaluate Buy-to-Let Property Returns](https://www.globalinfowiki.in/2026/07/rental-yield-calculator-evaluate-buy-to.html)
 * [Real Estate ROI Calculator — Evaluate Property Investment](https://www.globalinfowiki.in/2026/07/real-estate-roi-calculator-evaluate.html)
 * [Best Property Management Apps for Single-Family Home Landlords](https://www.globalinfowiki.in/2026/07/best-property-management-apps-for.html)
@@ -186,6 +203,28 @@ Welcome to the official open-source directory of interactive financial calculato
 
 ### 💼 Business, E-Commerce & Tech
 
+* [Gold Rate Drop India: 22K/24K Gold Jewellery Making Charge & 3% GST Calculator (November 2026)](https://www.globalinfowiki.in/2026/11/gold-rate-drop-india-22k24k-gold.html)
+* [Shopify India vs WooCommerce vs Dukaan Total Cost of Ownership Calculator](https://www.globalinfowiki.in/2026/11/shopify-india-vs-woocommerce-vs-dukaan.html)
+* [YouTube Sponsorship CPV & Brand Deal Rate Calculator India 2026](https://www.globalinfowiki.in/2026/11/youtube-sponsorship-cpv-brand-deal-rate.html)
+* [SaaS CAC Payback Period & Magic Number Growth Efficiency Calculator](https://www.globalinfowiki.in/2026/11/saas-cac-payback-period-magic-number.html)
+* [Blinkit vs Zepto vs Instamart Quick Commerce Commission & Margin Calculator](https://www.globalinfowiki.in/2026/11/blinkit-vs-zepto-vs-instamart-quick.html)
+* [Amazon India Easy Ship vs Self Ship vs FBA Fee Calculator 2026](https://www.globalinfowiki.in/2026/11/amazon-india-easy-ship-vs-self-ship-vs.html)
+* [Section 194O E-Commerce Operator TDS Calculator India — Amazon & Flipkart Sellers](https://www.globalinfowiki.in/2026/11/section-194o-e-commerce-operator-tds.html)
+* [Midjourney vs Flux.1 Pro vs Stable Diffusion API Image Generation Cost Calculator](https://www.globalinfowiki.in/2026/11/midjourney-vs-flux1-pro-vs-stable.html)
+* [Supabase vs Neon Postgres vs AWS RDS Cost & Compute Hour Calculator](https://www.globalinfowiki.in/2026/11/supabase-vs-neon-postgres-vs-aws-rds.html)
+* [Cursor Pro vs GitHub Copilot vs Supermaven ROI & Cost Calculator 2026](https://www.globalinfowiki.in/2026/11/cursor-pro-vs-github-copilot-vs.html)
+* [Resend vs SendGrid vs AWS SES Transactional Email Cost Calculator](https://www.globalinfowiki.in/2026/11/resend-vs-sendgrid-vs-aws-ses.html)
+* [Vercel vs Cloudflare Pages vs AWS Amplify Pro Pricing Calculator 2026](https://www.globalinfowiki.in/2026/11/vercel-vs-cloudflare-pages-vs-aws.html)
+* [Postman vs Bruno vs Insomnia Enterprise Pricing & Seat Cost Calculator](https://www.globalinfowiki.in/2026/11/postman-vs-bruno-vs-insomnia-enterprise.html)
+* [Pinecone vs Qdrant vs pgvector Vector Database Cost Calculator 2026](https://www.globalinfowiki.in/2026/11/pinecone-vs-qdrant-vs-pgvector-vector.html)
+* [OpenAI Realtime API Voice Cost Calculator — Audio In/Out vs Whisper + TTS Stack](https://www.globalinfowiki.in/2026/11/openai-realtime-api-voice-cost.html)
+* [DeepSeek-V3 vs Llama 3.3 70B API & Self-Hosting Cost Calculator](https://www.globalinfowiki.in/2026/11/deepseek-v3-vs-llama-33-70b-api-self.html)
+* [Stripe vs PayPal International Fee Calculator India — In-Hand INR & FX Spread](https://www.globalinfowiki.in/2026/11/stripe-vs-paypal-international-fee.html)
+* [Razorpay vs Cashfree Payment Gateway Fee Calculator India — Net Settlement & GST Breakdown](https://www.globalinfowiki.in/2026/10/razorpay-vs-cashfree-payment-gateway.html)
+* [Claude 3.5 Sonnet vs GPT-4o API Pricing Cost Calculator — Per 1M Tokens & Batch Discounts](https://www.globalinfowiki.in/2026/10/claude-35-sonnet-vs-gpt-4o-api-pricing.html)
+* [SaaS MRR to ARR & Net Revenue Retention (NRR) Calculator](https://www.globalinfowiki.in/2026/10/saas-mrr-to-arr-net-revenue-retention.html)
+* [E-Commerce ROAS & Break-Even Ad Spend Calculator for Indian D2C Brands](https://www.globalinfowiki.in/2026/10/e-commerce-roas-break-even-ad-spend.html)
+* [Freelance TDS Section 194J vs 194C Deductions & Refund Estimator India](https://www.globalinfowiki.in/2026/09/freelance-tds-section-194j-vs-194c.html)
 * [YouTube Shorts Ad Revenue Calculator — Estimate Earnings from Shorts Views](https://www.globalinfowiki.in/2026/11/youtube-shorts-ad-revenue-calculator.html)
 * [Freelancer Hourly Rate Calculator India — Calculate Your True Billable Rate & Salary](https://www.globalinfowiki.in/2026/11/freelancer-hourly-rate-calculator-india.html)
 * [SaaS Customer Acquisition Cost (CAC) Calculator — Optimize Your Marketing Spend & LTV Ratio](https://www.globalinfowiki.in/2026/11/saas-customer-acquisition-cost-cac.html)
